@@ -394,6 +394,7 @@ img {
     font-weight: 700;
     padding: 0px;
     width: 100%;
+    height: fit-content;
     display: flex;
     flex-direction: row;
     text-align: center;

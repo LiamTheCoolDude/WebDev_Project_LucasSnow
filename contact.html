@@ -8,6 +8,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=B612:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <script src="script.js" defer></script>
   </head>
 <body class="bgimg">
     <header class="navbar">
@@ -25,7 +26,7 @@
         <h1 id="description">Where do you want to ride next?</h1>
     </div>
     <div class="contact">
-        <div class="contactbox">
+        <form class="contactbox">
             <div class="contactboxsections">
                 <p>Name</p>
                 <input type="text" placeholder="e.g. John Smith">
@@ -33,15 +34,20 @@
             <div class="contactboxsections">   
                 <p>Email</p>
                 <input type="text" placeholder="e.g. abc123@gmail.com">
+            </div>
+            <div class="contactboxsections">   
+                <p>Phone Number</p>
+                <input type="tel" placeholder="e.g. 0851234567">
             </div>   
             <div class="contactboxsections">    
                 <p>Message</p>
                 <textarea type="text" id="messagebox" placeholder="What do you want to know?"></textarea>
             </div>
             <div class="contactboxsections">
-                <a>Send Message</a>
+                <button type="submit">Send Message</button>
+                <p id="messageFeedback"></p>
             </div>
-        </div>
+        </form>
         <div class="contactinfo">
             <p>Get in touch</p>
             <p>Phone</p>
