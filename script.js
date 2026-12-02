@@ -8,7 +8,7 @@ contactForm.addEventListener('submit', (event) => {
 
   if (message.length < 30) {
     feedback.textContent = 'Tell me a little more about yourself...';
-    feedback.style.color = 'red';
+    feedback.style.color = 'white';
   } else {
     feedback.textContent = '';
   }
